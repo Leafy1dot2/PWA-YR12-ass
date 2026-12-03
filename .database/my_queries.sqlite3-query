@@ -15,3 +15,13 @@
 
 -- SELECT * FROM extension WHERE language LIKE '#BASH';
 
+CREATE TABLE IF NOT EXISTS contact_list (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL
+);
+
+INSERT INTO contact_list (name, email) VALUES ('Test Person', 'test@example.com');
+SELECT * FROM contact_list;
+
+DELETE FROM contact_list WHERE email = 'test@example.com';

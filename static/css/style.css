@@ -7,16 +7,15 @@
 }
 
 body {
-  background-color: #cccccc;
   background-image: url("https://static.wikia.nocookie.net/skylanders-fan/images/0/00/Chill_Bill.png/revision/latest?cb=20190426234108"); /* The image used */
+  background-color: #cccccc;
   background-position: center;
-  background-repeat: no-repeat;
+  background-repeat: repeat-x;
   background-size: cover;
   background-attachment: fixed;
-
-  background: #a0fffa;
   font-family: "Nunito", sans-serif;
   font-size: 1rem;
+  color: #000000;
 }
 
 main {
@@ -55,7 +54,7 @@ nav ul li a:hover {
 }
 
 nav h1 {
-  color: #000000;
+  color: #fdff93;
   margin-bottom: 0.5rem;
 }
 
